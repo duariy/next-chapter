@@ -143,7 +143,7 @@ function draw() {
     const clues = b.clues.filter(c => !topicsIn([c.tag]).length).sort((x, y) => mine(y) - mine(x)).slice(0, 4).map(c => esc(c.tag));
     return `<li id="b${i}"><p class="stop" style="--c:${mix(A, B, progress(b, S.from, S.to))}">${STOPS[S.count][i]}</p>
       <h2 tabindex="-1">${esc(b.title)}</h2><p class="by">${esc(b.author)}</p><p class="facts">${facts}</p>
-      ${b.note ? `<p class="note">${esc(b.note)}</p>` : '<p class="note">Found on Open Library just now and placed by its tags.</p>'}
+      ${b.note ? `<p class="note">${esc(b.note)}</p>` : '<p class="note">Found on Open Library just now and placed by its tags, so topic warnings may be missing.</p>'}
       <dl class="why">${bar(S.from)}${bar(S.to)}</dl>
       <p class="tags">${near.length ? `Also ${near.join(' and ')}. ` : ''}${clues.length ? 'Tagged ' + clues.join(', ') + '.' : 'Placed by hand, since its tags don’t say much.'}</p>
       ${b.topics.length ? `<p class="heads">Heads up: ${b.topics.map(t => TOPICS[t][0].toLowerCase()).join(', ')}</p>` : ''}

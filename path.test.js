@@ -32,6 +32,7 @@ test('live books need three clues, a readable title and nothing off limits', () 
   const d = { key: '/works/OL1W', title: 'A Kind Book', author_name: ['A'], subject: ['Loneliness', 'Friendship, fiction', 'Hope'] };
   assert(P.readLive(d).feels.lonely); assert.equal(P.readLive({ ...d, subject: ['Loneliness'] }), null);
   ['人間失格', '[( A Man Called Ove - Large Print', 'Dork Diaries 15', 'Box Set / Two Novels'].forEach(title => assert.equal(P.readLive({ ...d, title }), null, title)); assert.equal(P.readLive({ ...d, subject: [...d.subject, 'Horror tales'] }), null);
+  assert.equal(P.readLive({ ...d, title: 'Waves (Vintage Classics Woolf Series)' }).title, 'Waves');
   assert.deepEqual(P.readLive({ ...d, subject: [...d.subject, 'Grief'] }).topics, ['death']); });
 
 // Not a pass or fail: how close do tags alone get to the hand ratings?

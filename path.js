@@ -82,7 +82,7 @@ function readStarter(b) {
 // A live book only has its tags. It needs three separate clues, or it is left out.
 function readLive(d) {
   const tags = d.subject || [], all = tags.join(' | ').toLowerCase();
-  const ed = d.editions && d.editions.docs && d.editions.docs[0], title = (ed && ed.title) || d.title || '';
+  const ed = d.editions && d.editions.docs && d.editions.docs[0], title = ((ed && ed.title) || d.title || '').replace(/\s*\([^)]*\)\s*$/, ''); // drop edition labels like (Vintage Classics)
   if (!d.key || !d.author_name || SKIP_LIVE.test(all) || !/^[\x20-\x7e\u00c0-\u017f\u2010-\u2026]+$/.test(title) || /\b(vol|volume|book|part)\.? ?\d|[\/\[\]]|large print|collection|omnibus|\D \d+$/i.test(title)) return null;
   const { feels, clues } = readTags(tags);
   if (clues.length < 3) return null;

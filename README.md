@@ -6,6 +6,8 @@ Most book sites match one book to one mood. This one builds a route: the first b
 
 **Try it:** https://duariy.github.io/next-chapter/
 
+<img src="demo.gif" width="800" alt="Going from stuck to comforted: a path of three books appears along a ribbon, then it changes for low energy, two books, a swapped book and a quicker pace.">
+
 ## What it does
 
 - **A path you can bend.** Pull the ribbon up to get to the good part sooner or down to take it slowly. Choose one, two or three books.
