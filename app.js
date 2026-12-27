@@ -148,7 +148,7 @@ function draw() {
       <p class="tags">${near.length ? `Also ${near.join(' and ')}. ` : ''}${clues.length ? 'Tagged ' + clues.join(', ') + '.' : 'Placed by hand, since its tags don’t say much.'}</p>
       ${b.topics.length ? `<p class="heads">Heads up: ${b.topics.map(t => TOPICS[t][0].toLowerCase()).join(', ')}</p>` : ''}
       ${more.about ? `<details><summary>What it’s about</summary><p>${esc(more.about)}</p></details>` : ''}
-      <div class="swap"><button type="button" class="plain" data-i="${i}" aria-expanded="false">Not this one</button> &ensp; <a href="https://openlibrary.org/works/${esc(b.key)}" target="_blank" rel="noopener">Open Library page</a></div></li>`;
+      <div class="swap"><button type="button" class="plain" data-i="${i}" aria-expanded="false">Not this one</button> &ensp; <a href="https://www.goodreads.com/search?q=${encodeURIComponent(b.title + ' ' + b.author)}" target="_blank" rel="noopener">Find on Goodreads</a></div></li>`;
   }).join('');
 }
 const mine = c => c.feels.includes(S.from) + c.feels.includes(S.to);
