@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Next Chapter</title>
+<meta name="description" content="Pick how you feel and how you want to feel. Get a short path of books between the two.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 2h16v28l-8-7-8 7z' fill='%23d9a441'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">Next Chapter</p>
+  <form id="form">
+    <h1 class="sentence"><label for="from">I feel</label> <select id="from"></select> <label for="to">and I want to feel</label> <select id="to"></select></h1>
+    <div class="row">
+      <fieldset><legend>How many books</legend><div class="pick" id="count"></div></fieldset>
+      <fieldset><legend>Energy for reading</legend><div class="pick" id="energy"></div></fieldset>
+      <button class="go">Find my path</button>
+    </div>
+    <details id="more"><summary>Topics to avoid<span id="avoiding"></span></summary>
+      <div class="chips" id="avoid"></div>
+      <p>This goes by Open Library tags and my own notes, so it can miss things. Check a book first if a topic really matters to you.</p>
+    </details>
+  </form>
+</header>
+<main id="main" hidden>
+  <section class="map" aria-label="Your path">
+    <div class="stage" id="stage"><svg id="svg" aria-hidden="true"></svg><span class="end a" id="endA"></span><span class="end b" id="endB"></span><div id="covers"></div></div>
+    <div class="bend"><label for="pace">Pull the ribbon to change the pace</label>
+      <div><span>Gentle</span><input type="range" id="pace" min="0" max="1" step=".05" value=".5"><span>Quick</span></div></div>
+  </section>
+  <p id="say" role="status"></p>
+  <ol id="books"></ol>
+  <div class="under">
+    <label class="tick"><input type="checkbox" id="beyond"> Look past the starter list</label>
+    <button type="button" class="plain" id="copy">Copy my path</button>
+    <button type="button" class="plain" id="reset" hidden>Bring back swapped books</button>
+  </div>
+</main>
+<footer>
+  <p>Borrowed from a music therapy idea: start with what matches your mood, then shift a little at a time. This is a reading list and not a treatment. If things feel really heavy, talk to someone you trust. In Canada you can call or text 9-8-8 any time.</p>
+  <p>Book details from <a href="https://openlibrary.org">Open Library</a>. <a href="https://github.com/duariy/next-chapter">Code</a></p>
+</footer>
+<script src="data/books.js"></script><script src="path.js"></script><script src="app.js"></script>
+</body>
+</html>

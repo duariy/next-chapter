@@ -1,0 +1,119 @@
+# The starter list. One book per line:
+# title | author | feelings (1 a little, 2 clearly, 3 strongly) | topics to warn about | one line about it | Open Library id, only if the search finds the wrong record
+# feelings: lonely sad heartbroken anxious tired stuck angry / hopeful calm comforted amused brave curious loved
+# topics: death suicide abuse war illness addiction violence sexual
+Eleanor Oliphant Is Completely Fine|Gail Honeyman|lonely3 hopeful2 comforted2 amused1|suicide abuse addiction death|Someone who has every day planned out, until a small act of kindness gets in.
+Convenience Store Woman|Sayaka Murata|lonely2 stuck2 amused2||A funny, odd little book about not fitting the life everyone expects.
+A Man Called Ove|Fredrik Backman|lonely3 sad2 comforted3 amused2|death suicide|A grumpy neighbour gets adopted by the people next door.|OL16793865W
+The Remains of the Day|Kazuo Ishiguro|lonely2 heartbroken2 stuck2 sad1 calm1|war death|A butler looks back at everything he never said.
+Frankenstein|Mary Shelley|lonely3 angry2 sad2 curious1|violence death|The creature just wants someone to talk to.
+The Heart Is a Lonely Hunter|Carson McCullers|lonely3 sad3|suicide death|Four people in one town tell their troubles to the same quiet man.
+Jane Eyre|Charlotte Brontë|lonely2 brave3 loved2 hopeful1|abuse death|Alone in the world and still refuses to be made small.
+The Secret Garden|Frances Hodgson Burnett|lonely2 hopeful3 calm2 comforted2|death illness|Two lonely kids and a garden all come back to life.
+Klara and the Sun|Kazuo Ishiguro|lonely2 curious2 hopeful1 sad1|illness|An artificial friend tries to understand what love is.
+Piranesi|Susanna Clarke|lonely2 curious3 calm2|death|One person in an endless house of statues and tides.
+The Housekeeper and the Professor|Yoko Ogawa|lonely1 comforted2 calm2 curious2|illness|A small found family built out of maths and dinners.
+Before the Coffee Gets Cold|Toshikazu Kawaguchi|heartbroken2 sad2 hopeful2 comforted2|death illness|A café where you can go back in time until your coffee cools.|OL20019347W
+Kitchen|Banana Yoshimoto|sad2 lonely2 comforted3 hopeful1|death violence|Grief, late-night cooking and people who take you in.|OL2637599W
+A Monster Calls|Patrick Ness|sad3 angry2 brave2 hopeful1|death illness|A monster comes for the truth a boy can’t say out loud.
+The Year of Magical Thinking|Joan Didion|sad3 lonely1|death illness|The clearest account of how strange grief is.
+H Is for Hawk|Helen Macdonald|sad3 lonely2 curious2 calm1|death|Training a goshawk as a way through losing a parent.
+Hamnet|Maggie O'Farrell|sad3 heartbroken1|death illness|A family before and after losing a child.
+When Breath Becomes Air|Paul Kalanithi|sad3 curious2 brave2 hopeful1|death illness|A surgeon becomes the patient and asks what makes a life matter.
+Tuesdays with Morrie|Mitch Albom|sad2 hopeful2 comforted2|death illness|Weekly visits with an old teacher who has a lot left to say.
+The Five People You Meet in Heaven|Mitch Albom|sad2 stuck1 hopeful2 comforted2|death war|A man who thinks his life was small finds out it wasn’t.
+Normal People|Sally Rooney|heartbroken3 lonely2 loved2|abuse suicide sexual|Two people who keep almost getting it right.
+High Fidelity|Nick Hornby|heartbroken3 stuck2 amused3|sexual|A breakup, a record shop and a list of every breakup before it.
+Heartburn|Nora Ephron|heartbroken3 angry2 amused3||A marriage falls apart with jokes and recipes.
+Persuasion|Jane Austen|heartbroken3 loved3 hopeful2 calm1||Eight years after letting love go, a second chance walks in.
+Sense and Sensibility|Jane Austen|heartbroken3 loved2 amused1 hopeful1|illness|One sister hides her heartbreak and the other can’t.
+Wild|Cheryl Strayed|heartbroken2 sad2 brave3 hopeful2|death addiction sexual|A long solo hike after everything falls apart.
+Eat, Pray, Love|Elizabeth Gilbert|heartbroken3 stuck2 hopeful2 calm1|suicide|A divorce, then a year of starting again in three countries.
+Tiny Beautiful Things|Cheryl Strayed|heartbroken2 sad2 stuck1 comforted3 hopeful2|death abuse addiction|Advice letters answered with real honesty.
+Evvie Drake Starts Over|Linda Holmes|stuck2 sad1 heartbroken1 anxious1 loved3 hopeful2|death abuse|Two people who have both lost their thing share a house.
+Beach Read|Emily Henry|heartbroken2 stuck2 loved3 amused2|death sexual|Two blocked writers swap genres for a summer.
+The Unlikely Pilgrimage of Harold Fry|Rachel Joyce|stuck2 sad2 lonely1 hopeful2 brave2|death suicide illness|He goes out to post a letter and just keeps walking.
+The Midnight Library|Matt Haig|stuck3 sad2 hopeful3|suicide death|A library of every life you could have lived.
+The Alchemist|Paulo Coelho|stuck3 hopeful2 brave2 curious2||A shepherd leaves everything he knows to follow a dream.|OL796465W
+Siddhartha|Hermann Hesse|stuck2 calm3 curious2||A long search for peace that ends beside a river.
+Man's Search for Meaning|Viktor E. Frankl|stuck2 sad2 hopeful3 brave2|war death suicide|What keeps people going when everything is taken.|OL1268413W
+The Bell Jar|Sylvia Plath|stuck3 sad3 lonely2 tired1|suicide abuse|What it’s like when every choice feels closed.
+My Year of Rest and Relaxation|Ottessa Moshfegh|tired3 stuck2 lonely2 amused1|addiction death sexual|Someone decides to sleep for a year.
+Big Magic|Elizabeth Gilbert|stuck3 brave2 curious2 hopeful1||A push to make things without waiting to feel ready.
+The War of Art|Steven Pressfield|stuck3 brave3||Short, blunt chapters about the thing that stops you starting.
+Bird by Bird|Anne Lamott|stuck3 anxious2 amused2 comforted2||Writing advice that works for any scary big task.
+The Phantom Tollbooth|Norton Juster|stuck2 amused3 curious3||A bored kid drives through a tollbooth into a land of wordplay.
+The Hobbit|J.R.R. Tolkien|stuck2 anxious1 brave3 curious2 comforted1|war death|A homebody gets talked into an adventure.
+Turtles All the Way Down|John Green|anxious3 lonely1 hopeful1 comforted1|suicide death|Written from inside a mind that won’t stop spiralling.
+Reasons to Stay Alive|Matt Haig|anxious3 sad2 hopeful3 comforted2|suicide|Someone who got through it writes back to the worst days.
+Furiously Happy|Jenny Lawson|anxious3 sad1 amused3 comforted1|suicide|Very funny essays about very hard days.
+Notes on a Nervous Planet|Matt Haig|anxious3 tired2 calm2||Short notes on staying okay when everything is loud.
+Anxious People|Fredrik Backman|anxious3 amused3 comforted2 hopeful1|suicide|The worst bank robber ever takes an apartment viewing hostage.
+The Trial|Franz Kafka|anxious3 stuck2 angry1|death violence|Arrested one morning and nobody will say why.|OL498463W
+Fahrenheit 451|Ray Bradbury|anxious2 angry2 brave2 stuck1|war suicide violence death|A man who burns books starts reading them.
+Station Eleven|Emily St. John Mandel|anxious2 sad2 hopeful2 curious1|death illness violence|After the world ends, a theatre troupe keeps performing.
+The Martian|Andy Weir|anxious2 lonely1 amused3 curious3 brave2||Stranded on Mars with potatoes, science and bad jokes.
+Project Hail Mary|Andy Weir|anxious2 lonely1 curious3 brave3 amused2|death suicide|Wakes up alone on a spaceship and has to work out why.
+Letters to a Young Poet|Rainer Maria Rilke|lonely3 stuck2 anxious1 calm3 comforted1||Kind letters about being alone and being patient.
+Meditations|Marcus Aurelius|anxious2 angry2 calm3 brave1|death|A Roman emperor’s private notes on keeping steady.
+The Things You Can See Only When You Slow Down|Haemin Sunim|tired3 anxious2 calm3 comforted1||A page or two at a time, for when you can’t do more.
+A Psalm for the Wild-Built|Becky Chambers|tired3 stuck2 calm3 comforted2 curious2 hopeful1||A tea monk and a robot talk about what people need.
+Legends & Lattes|Travis Baldree|tired2 comforted3 calm2 hopeful1 loved1||A retired fighter opens a coffee shop.
+The House in the Cerulean Sea|TJ Klune|tired2 lonely2 stuck1 comforted3 loved2 amused2 hopeful2|abuse|A rule follower is sent to inspect a very unusual orphanage.
+How to Do Nothing|Jenny Odell|tired3 anxious1 angry1 curious2 calm2||A case for taking your attention back.
+Wintering|Katherine May|tired3 sad2 calm3 comforted2 hopeful1|illness|About the seasons when you need to stop.
+Burnout: The Secret to Unlocking the Stress Cycle|Emily Nagoski|tired3 angry2 brave1 hopeful1||Why rest alone doesn’t fix it and what does help.
+Four Thousand Weeks|Oliver Burkeman|tired2 anxious2 calm2 curious1|death|You can’t do it all and that turns out to be a relief.
+Days at the Morisaki Bookshop|Satoshi Yagisawa|heartbroken2 tired2 comforted3 calm2 hopeful1||After a breakup, a room above an uncle’s used bookshop.
+Welcome to the Hyunam-dong Bookshop|Hwang Bo-reum|tired3 stuck2 comforted3 calm2 hopeful1||Someone burnt out quits and opens a small bookshop.
+What You Are Looking For Is in the Library|Michiko Aoyama|stuck3 tired2 comforted2 hopeful3||A librarian hands five people the book they didn’t know they needed.
+The Enchanted April|Elizabeth von Arnim|tired3 stuck1 calm3 loved2 hopeful2 amused1||Four strangers rent an Italian castle to get out of the rain.
+Less|Andrew Sean Greer|heartbroken2 stuck2 tired1 amused3 loved2||Goes around the world to avoid an ex’s wedding.
+Where'd You Go, Bernadette|Maria Semple|stuck2 anxious2 angry1 amused3||A genius who stopped making things disappears.
+Circe|Madeline Miller|angry2 lonely3 brave3 hopeful1|abuse violence death|Exiled to an island, she finds out how powerful she is.
+The Count of Monte Cristo|Alexandre Dumas|angry3 brave2 curious1 hopeful1|suicide violence death|The original very long, very satisfying revenge plan.|OL36287W
+True Grit|Charles Portis|angry2 brave3 amused2|violence death|A fourteen year old hires a marshal and goes along too.
+Matilda|Roald Dahl|angry2 lonely1 brave2 amused3 comforted1|abuse|A small reader takes on some terrible grownups.
+I Know Why the Caged Bird Sings|Maya Angelou|angry2 sad2 lonely1 brave3 hopeful2|abuse|A childhood of hurt and the voice that came out of it.
+The Hate U Give|Angie Thomas|angry3 sad2 brave3 hopeful1|death violence|A witness has to decide whether to speak up.
+Between the World and Me|Ta-Nehisi Coates|angry3 sad2|violence death|A letter from a father to his son about being Black in America.
+Wuthering Heights|Emily Brontë|angry3 heartbroken3 sad1|abuse death violence|Nobody behaves well and nobody lets go.
+Lessons in Chemistry|Bonnie Garmus|angry3 sad1 brave3 amused2 hopeful1|abuse death suicide|A chemist pushed out of the lab takes over a cooking show.
+Men Explain Things to Me|Rebecca Solnit|angry3 curious1 hopeful1|abuse violence|Sharp essays for when you’re tired of being talked over.
+Anger|Thich Nhat Hanh|angry3 calm3 comforted1||A gentle guide to looking after your anger.
+To Kill a Mockingbird|Harper Lee|angry2 brave3 comforted1 hopeful1|abuse death violence|Doing the right thing when you already know you’ll lose.
+Catch-22|Joseph Heller|angry2 anxious2 amused3|war death violence sexual|The rules make no sense and that’s the joke.
+The Hitchhiker's Guide to the Galaxy|Douglas Adams|anxious1 stuck1 amused3 curious3||Earth is gone. Don’t panic.
+Good Omens|Terry Pratchett|anxious1 amused3 curious1 comforted1||An angel and a demon would rather the world didn’t end.
+Braiding Sweetgrass|Robin Wall Kimmerer|angry1 calm2 curious3 hopeful3||A botanist on plants, gifts and giving back.
+Pilgrim at Tinker Creek|Annie Dillard|lonely1 calm2 curious3||A year of looking very closely at one creek.
+The Summer Book|Tove Jansson|sad1 calm3 comforted2 amused1|death|A grandmother and a girl on a tiny island.
+Anne of Green Gables|L. M. Montgomery|lonely2 comforted3 amused2 hopeful2|death|An orphan nobody asked for turns out to be exactly right.
+I Capture the Castle|Dodie Smith|stuck1 heartbroken1 amused2 loved2 hopeful1||Broke in a crumbling castle and writing it all down.
+Cold Comfort Farm|Stella Gibbons|stuck1 amused3 comforted1||A very tidy person fixes her very gloomy relatives.
+Howl's Moving Castle|Diana Wynne Jones|stuck2 tired1 amused2 loved2 brave2 curious1||Being cursed is the best thing that happens to her.
+Pride and Prejudice|Jane Austen|angry1 loved3 amused2||Two people who are wrong about each other.
+The Princess Bride|William Goldman|amused3 loved2 brave2|violence|Fencing, fighting, true love and a lot of jokes.
+Red, White & Royal Blue|Casey McQuiston|anxious1 loved3 amused2 hopeful2|sexual|The first son and a prince have to pretend to be friends.
+A Short History of Nearly Everything|Bill Bryson|curious3 amused2||How we know what we know, told with jokes.
+Cosmos|Carl Sagan|lonely1 curious3 hopeful2 calm1||Makes being tiny feel wonderful.
+An Immense World|Ed Yong|curious3 calm1||What the world is like to other animals.
+The Thursday Murder Club|Richard Osman|lonely1 amused3 comforted2 curious2|death illness suicide violence|Four retirees solve cold cases, then get a warm one.
+84, Charing Cross Road|Helene Hanff|lonely1 comforted3 amused2 calm1|death|Twenty years of letters between a reader and a bookshop.
+The Guernsey Literary and Potato Peel Pie Society|Mary Ann Shaffer|lonely1 sad1 comforted3 loved2 hopeful2 amused2|war death|Letters from an island book club that got through a war.
+The Boy, the Mole, the Fox and the Horse|Charlie Mackesy|lonely2 anxious2 sad1 tired1 comforted3 hopeful2 calm1||Four friends, a few words a page and a lot of cake.
+The Little Prince|Antoine de Saint-Exupéry|lonely2 sad1 heartbroken1 curious2 calm1 comforted1|death|A small prince who left his rose behind.|OL10263W
+Educated|Tara Westover|angry2 stuck2 brave3 hopeful1|abuse violence|Leaves the only life she knows to learn.
+The Left Hand of Darkness|Ursula K. Le Guin|lonely2 curious3 brave1|death|An envoy alone on a frozen planet learns to trust someone.
+A Wizard of Earthsea|Ursula K. Le Guin|anxious2 angry1 lonely1 brave3 calm1|death|He has to stop running from his own shadow.
+Upstream|Mary Oliver|tired1 lonely1 calm3 curious2||Quiet essays about paying attention.
+The Wind in the Willows|Kenneth Grahame|tired1 calm2 comforted3 amused2||Boats, picnics and good friends.
+The Flatshare|Beth O'Leary|heartbroken2 anxious1 loved3 amused2 comforted1|abuse|They share a bed at different hours and only talk in notes.
+Book Lovers|Emily Henry|tired2 loved3 amused2|death sexual|The workaholic who usually gets dumped gets the love story.
+The Rosie Project|Graeme Simsion|lonely2 loved3 amused3||A scientist designs a survey to find a wife. It goes badly.
+Daring Greatly|Brené Brown|anxious2 lonely1 brave3 hopeful1||Research on why being seen is so scary and worth it.
+Crying in H Mart|Michelle Zauner|sad3 lonely1 angry1 comforted1|death illness|Losing a mother and holding on through food.
+All About Love|bell hooks|heartbroken2 lonely2 angry1 loved2 hopeful2|abuse|What love is and why nobody teaches it.
+The Song of Achilles|Madeline Miller|heartbroken3 loved3 sad2 brave2|war death violence sexual|You know how it ends and it still gets you.
+Hyperbole and a Half|Allie Brosh|sad2 anxious1 amused3|suicide|Drawings about dogs, cake and depression.
+Born a Crime|Trevor Noah|angry2 amused3 brave2 hopeful1|abuse violence|Growing up illegal under apartheid, told by a comedian.
