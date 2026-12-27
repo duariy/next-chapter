@@ -6,8 +6,6 @@ Pick how you feel now and how you want to feel. Then get a short path of books b
 
 <img src="demo.gif" width="800" alt="Going from stuck to comforted: a path of three books appears along a ribbon, then it changes for low energy, two books, a swapped book and a quicker pace.">
 
-*The recording is trimmed and partly sped up.*
-
 Most book sites match one book to one mood and stop there. This one builds a path instead. The first book gets where you are and the next one turns the corner. The last one lands you where you want to be.
 
 ## What you can do
