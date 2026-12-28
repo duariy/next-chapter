@@ -24,7 +24,7 @@ Most book sites match one book to one mood and stop there. This one builds a pat
 
 I also checked how well tags do on their own. The strongest feeling from the tags matched my list for 85 of the 103 books that had useful tags. I wrote the rules with those same books in mind so new books will probably do worse.
 
-The idea comes from the [iso principle](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8656869/) in music therapy. You start with music that matches your mood and shift it little by little. I wanted to see if the same thing works with books. That research is about music and it's still limited so this is a reading list and not a treatment.
+The idea comes from the [iso principle](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8656869/) in music therapy. You start with music that matches your mood and shift it little by little. I wanted to see if the same thing works with books.
 
 ## Built with
 
