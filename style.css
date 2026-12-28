@@ -6,7 +6,7 @@ button,select,input{font:inherit;color:inherit}button,select,summary,label{curso
 header{background:var(--green);color:#f3f6f1;padding:28px max(24px,calc(50vw - 540px)) 30px}
 .name{font:400 22px Gloock,serif;margin:0 0 44px}
 .sentence{font:400 clamp(34px,5.6vw,66px)/1.24 Gloock,serif;margin:0 0 36px;letter-spacing:-.01em;text-wrap:balance}
-.sentence select{appearance:none;background:none;border:0;border-bottom:3px solid;border-radius:0;padding:0 .1em;font:inherit;line-height:1.15;field-sizing:content;max-width:100%}
+.sentence select{appearance:none;background:none;border:0;border-bottom:3px solid;border-radius:0;padding:0 .1em;font:inherit;line-height:1.15;field-sizing:content;min-width:1.8em;max-width:100%}
 .sentence option{font:17px system-ui;color:#1b2925;background:#fff}
 #from{color:var(--al)}#to{color:var(--bl)}
 .row{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end}

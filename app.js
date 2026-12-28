@@ -7,10 +7,10 @@ const FEEL = { // name on the page, colour, lighter colour for the dark header
   brave: ['brave', '#c2452f', '#f8a48f'], curious: ['curious', '#3b86a8', '#95d0ea'], loved: ['swept up in love', '#b8506f', '#f4afc3'] };
 const word = f => FEEL[f][0];
 const starter = STARTER.map(readStarter), found = {}, extra = {};
-const S = { from: 'lonely', to: 'hopeful', count: 3, pace: .5, energy: 'some', avoid: [], beyond: false };
+const S = { from: '', to: '', count: 3, pace: .5, energy: 'some', avoid: [], beyond: false };
 let path = [], skip = [], skipAuthors = [], maxPages, maxHeavy, asking = 0;
 
-const options = list => list.map(f => `<option value="${f}">${word(f)}</option>`).join('');
+const options = list => '<option value=""></option>' + list.map(f => `<option value="${f}">${word(f)}</option>`).join('');
 $('from').innerHTML = options(HEAVY); $('to').innerHTML = options(LIGHT);
 const radios = (name, list) => $(name).innerHTML = list.map(([v, t]) => `<label><input type="radio" name="${name}" value="${v}">${t}</label>`).join('');
 radios('count', [[1, 'One'], [2, 'Two'], [3, 'Three']]); radios('energy', [['low', 'Low'], ['some', 'Some'], ['lots', 'Lots']]);
@@ -25,7 +25,7 @@ function readLink() {
   if (ROOM[q.get('energy')]) S.energy = q.get('energy');
   if (q.has('pace')) S.pace = Math.min(1, Math.max(0, +q.get('pace') || 0));
   S.avoid = (q.get('avoid') || '').split(',').filter(t => TOPICS[t]); S.beyond = q.get('beyond') === '1';
-  return q.has('from');
+  return !!(S.from && S.to);
 }
 const writeLink = () => history.replaceState(null, '', '#' + new URLSearchParams({ from: S.from, to: S.to, books: S.count, energy: S.energy, pace: S.pace, ...(S.avoid.length && { avoid: S.avoid }), ...(S.beyond && { beyond: 1 }) }));
 function paintForm() {
@@ -35,8 +35,8 @@ function paintForm() {
   colours();
 }
 function colours() {
-  const r = document.documentElement.style, a = $('from').value, b = $('to').value;
-  r.setProperty('--al', FEEL[a][2]); r.setProperty('--bl', FEEL[b][2]);
+  const r = document.documentElement.style, a = $('from').value, b = $('to').value, plain = '#f3f6f1';
+  r.setProperty('--al', a ? FEEL[a][2] : plain); r.setProperty('--bl', b ? FEEL[b][2] : plain);
   $('avoiding').textContent = S.avoid.length ? ` (${S.avoid.length} on)` : '';
 }
 
@@ -161,7 +161,7 @@ $('form').addEventListener('change', e => {
   else if (e.target.name === 'energy') S.energy = e.target.value;
   else if (e.target.closest('#avoid')) S.avoid = [...document.querySelectorAll('#avoid :checked')].map(i => i.value);
   else { S.from = $('from').value; S.to = $('to').value; forget(); }
-  colours(); if (!$('main').hidden) start();
+  colours(); if (!$('main').hidden && S.from && S.to) start();
 });
 $('beyond').addEventListener('change', e => { S.beyond = e.target.checked; start(); });
 $('reset').addEventListener('click', () => { forget(); start(); });
